@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Mercedes-Benz_GL-Class"
+
+generations:
+  - name: "First Generation (X164)"
+    start_year: 2007
+    end_year: 2012
+    description: "Full-size SUV on the W164 M-Class platform, with V6 and V8 gasoline and diesel engines and 4MATIC all-wheel drive."
+  - name: "Second Generation (X166)"
+    start_year: 2013
+    end_year: 2016
+    description: "Full-size SUV, renamed the GLS-Class in 2016."
