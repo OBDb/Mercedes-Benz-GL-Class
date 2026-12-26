@@ -1,0 +1,29 @@
+command_id: 7E0.015C
+test_cases:
+- expected_values:
+    EOT: 41
+  response: 7E803415C51
+- expected_values:
+    EOT: 43
+  response: 7E803415C53
+- expected_values:
+    EOT: 45
+  response: 7E803415C55
+- expected_values:
+    EOT: 46
+  response: 7E803415C56
+- expected_values:
+    EOT: 47
+  response: 7E803415C57
+- expected_values:
+    EOT: 48
+  response: 7E803415C58
+- expected_values:
+    EOT: 49
+  response: 7E803415C59
+- expected_values:
+    EOT: 50
+  response: 7E803415C5A
+- expected_values:
+    EOT: 51
+  response: 7E803415C5B
